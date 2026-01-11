@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeportesAnser | Catálogo Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); 
+            margin: 0; 
+            padding: 0; 
+            color: #333; 
+        }
+
+        /* Encabezado del catálogo */
+        .header-catalogo {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), 
+                        url('https://images.unsplash.com/photo-1510129466490-bf3c942d9f47?q=80&w=1000&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            padding: 60px 20px;
+            color: white;
+            text-align: center;
+            border-bottom: 4px solid #0052D4;
+        }
+
+        h1 { margin: 0; font-size: 2.5rem; text-transform: uppercase; letter-spacing: 2px; }
+        .subtitulo { color: #ffcc00; margin-top: 10px; font-weight: 600; text-transform: uppercase; font-size: 0.9rem; }
+
+        /* Contenedor principal */
+        .main-content { padding: 40px 20px; }
+
+        .catalogo-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0;
+            list-style: none;
+        }
+
+        /* Tarjeta de Producto Mejorada */
+        .producto-card {
+            background: white;
+            border-radius: 20px;
+            padding: 10px;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .producto-card:hover { 
+            transform: translateY(-10px); 
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+            border-color: #0052D4;
+        }
+
+        /* Contenedor de imagen */
+        .img-wrapper {
+            width: 100%;
+            height: 230px;
+            overflow: hidden;
+            border-radius: 15px;
+            background-color: #f9f9f9;
+        }
+
+        .producto-card img { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+            transition: transform 0.5s ease;
+        }
+
+        .producto-card:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Textos del producto */
+        .producto-card h3 { 
+            font-size: 1rem; 
+            margin: 15px 0 5px 0; 
+            color: #1a1a1a; 
+            height: 40px; /* Para que todos los títulos midan lo mismo */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .precio { 
+            font-weight: 700; 
+            color: #25D366; 
+            font-size: 1.3rem; 
+            margin-bottom: 15px;
+        }
+
+        /* Botón de volver mejorado */
+        .btn-volver {
+            display: block; 
+            width: fit-content; 
+            margin: 50px auto; 
+            padding: 12px 35px;
+            background: #1a1a1a; 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn-volver:hover {
+            background: #0052D4;
+            transform: translateX(-5px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #1a1a1a;
+            color: #888;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-catalogo">
+        <h1>📖 Nuestro Catálogo</h1>
+        <p class="subtitulo">Equipamiento para Niños</p>
+        <p class="subtitulo">talla 6-8, 10-12, 14-16 </p>
+    </header>
+
+    <div class="main-content">
+        <ul class="catalogo-container">
+            <li class="producto-card"><div class="img-wrapper"><img src="ArgentinaNegro.jpg"></div><h3>Jersey Argentina Negro</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="ArgentinaAzul.jpg"></div><h3>Jersey Argentina Azul</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="PortugalBlanco.jpg"></div><h3>Uniforme Portugal Blanco</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="PortugalRojo.jpg"></div><h3>Uniforme Portugal Rojo</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="MexicoVerde.jpg"></div><h3>Uniforme México Verde</h3><p class="precio">$350</p></li>
+            
+            <li class="producto-card"><div class="img-wrapper"><img src="MexicoNegro.jpg"></div><h3>Uniforme México Negro</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="MexicoGuinda.jpg"></div><h3>Uniforme México Guinda</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="EspañaRojo.jpg"></div><h3>Uniforme España Rojo</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="ChivasBlanco.jpg"></div><h3>Uniforme Chivas Blanco</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="ChivasRojo.jpg"></div><h3>Uniforme Chivas Rojo</h3><p class="precio">$350</p></li>
+
+            <li class="producto-card"><div class="img-wrapper"><img src="TigresNaranja.jpg"></div><h3>Uniforme Tigres Naranja</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="TolucaNegro.jpg"></div><h3>Uniforme Toluca Negro</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="TolucaRojo.jpg"></div><h3>Uniforme Toluca Rojo</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="ItaliaAzul.jpg"></div><h3>Uniforme Italia Azul</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="PueblaAzul.jpg"></div><h3>Uniforme Puebla Azul</h3><p class="precio">$350</p></li>
+
+            <li class="producto-card"><div class="img-wrapper"><img src="PueblaBlnaco.jpg"></div><h3>Uniforme Puebla Blanco</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="PumaAzul.jpg"></div><h3>Uniforme Pumas Azul</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="NecaxaBlanco.jpg"></div><h3>Uniforme Necaxa Blanco</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="NecaxaRojo.jpg"></div><h3>Uniforme Necaxa Rojo</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="CruzAzulAzul.jpg"></div><h3>Uniforme Cruz Azul Azul</h3><p class="precio">$350</p></li>
+
+            <li class="producto-card"><div class="img-wrapper"><img src="CruzAzulBlanco.jpg"></div><h3>Uniforme Cruz Azul Blanco</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="NecaxaBlanco.jpg"></div><h3>Uniforme Necaxa Local</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="NecaxaRojo.jpg"></div><h3>Uniforme Necaxa Visitante</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="AmericaAmarillo.jpg"></div><h3>Uniforme América Amarillo</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="AmericaAzul.jpg"></div><h3>Uniforme América Azul</h3><p class="precio">$350</p></li>
+
+            <li class="producto-card"><div class="img-wrapper"><img src="BrasilCristo.jpg"></div><h3>Jersey Brasil Cristo</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="ParisAzul.jpg"></div><h3>Jersey PSG Azul</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="JaponNaranja.jpg"></div><h3>Jersey Japón Naranja</h3><p class="precio">$350</p></li>
+            <li class="producto-card"><div class="img-wrapper"><img src="MilanNegro.jpg"></div><h3>Jersey AC Milan Negro</h3><p class="precio">$350</p></li>
+        </ul>
+    </div>
+
+    <a href="index.html" class="btn-volver">← VOLVER AL INICIO</a>
+
+    <footer>
+        &copy; 2026 DeportesAnser - El Siglo XXI Tijuana
+    </footer>
+
+</body>
+</html>

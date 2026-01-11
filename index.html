@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeportesAnser | Inicio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * { box-sizing: border-box; }
+
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            text-align: center; 
+            /* Un fondo con un degradado suave para que no sea solo gris */
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); 
+            margin: 0; 
+            padding: 0; 
+            color: #333; 
+            min-height: 100vh;
+        }
+
+        /* Hero con un color azul deportivo profundo y overlay */
+        .hero {
+            background: linear-gradient(rgba(20, 30, 48, 0.8), rgba(36, 59, 85, 0.8)), 
+                        url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=1000&auto=format&fit=crop'); 
+            background-size: cover;
+            background-position: center;
+            padding: 100px 20px;
+            color: white;
+            border-bottom: 5px solid #e74c3c; /* Línea roja de pasión */
+        }
+
+        h1 { 
+            font-size: 3rem; 
+            margin: 0; 
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            margin-top: 10px;
+            color: #ffcc00; /* Amarillo para resaltar el texto */
+            text-transform: uppercase;
+        }
+
+        .menu-container {
+            max-width: 450px;
+            margin: -40px auto 40px; 
+            padding: 0 20px;
+        }
+
+        .btn { 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px auto; 
+            padding: 20px; 
+            width: 100%; 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 50px; /* Botones más redondeados */
+            font-weight: 700;
+            font-size: 1.1rem;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            border: 2px solid rgba(255,255,255,0.1);
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+        }
+
+        /* Colores más vivos */
+        .btn-catalogo { 
+            background: linear-gradient(45deg, #0052D4, #4364F7, #6FB1FC); /* Azul Champions */
+        } 
+
+        .btn-whatsapp { 
+            background: linear-gradient(45deg, #1D976C, #25D366); /* Verde Vibrante */
+        } 
+
+        .btn-info { 
+            background: linear-gradient(45deg, #333, #555); /* Gris Oscuro Pro */
+        }
+
+        .emoji {
+            margin-right: 12px;
+            font-size: 1.5rem;
+            background: rgba(255,255,255,0.2);
+            padding: 5px;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            background: #1a1a1a;
+            color: #ccc;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>DeportesAnser</h1>
+        <p>¡Vístete Como Todo Un Campeón! ⚽</p>
+    </section>
+
+    <div class="menu-container">
+        <a href="Catalogo.html" class="btn btn-catalogo">
+            <span class="emoji">⚽</span> VER CATÁLOGO
+        </a>
+
+        <a href="https://wa.me/5216643131893?text=!hola%20que%20tal%20quisiera%20informacion" target="_blank" class="btn btn-whatsapp">
+            <span class="emoji">💬</span> PEDIR POR WHATSAPP
+        </a>
+
+        <a href="contacto.html" class="btn btn-info">
+            <span class="emoji">📍</span> UBICACIÓN Y HORARIOS
+        </a>
+    </div>
+
+    <footer>
+        &copy; 2026 DeportesAnser - Tijuana, BC. <br>
+        Los mejores uniformes en el Swap Meet  Siglo XXI
+    </footer>
+
+</body>
+</html>
